@@ -1,10 +1,10 @@
 {
-  "league_id": "K5",
-  "league_name": "K5 Championship",
-  "version": 14,
-  "last_updated": "2026-12-04",
-  "database_file": "K5Championship-league.ddp",
-  "sha256": "<worked out by the app>",
-  "file_size": 123456,
-  "changelog": "Initial league release"
+    "league_id": "K5",
+    "league_name": "K5 Championship",
+    "version": 1,
+    "last_updated": "2026-12-04",
+    "database_file": "K5Championship-league.ddp",
+    "sha256": "2de954535ee4c9643b3a80cfe7fe4ad3715806da11706bdd22819d5808b78456",
+    "file_size": 15452809,
+    "changelog": ""
 }
