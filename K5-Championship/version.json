@@ -3,8 +3,8 @@
   "league_name": "K5 Championship",
   "version": 1,
   "last_updated": "2026-12-04",
-  "database_file": "league.db",
-  "sha256": "",
-  "file_size": 0,
+  "database_file": "K5Championship-league.ddp",
+  "sha256": "<worked out by the app>",
+  "file_size": 123456,
   "changelog": "Initial league release"
 }
