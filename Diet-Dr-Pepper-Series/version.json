@@ -1,0 +1,10 @@
+{
+  "league_id": "DDP",
+  "league_name": "Diet Dr Pepper Series",
+  "version": 1,
+  "last_updated": "2026-12-04",
+  "database_file": "league.db",
+  "sha256": "",
+  "file_size": 0,
+  "changelog": "Initial league release"
+}
