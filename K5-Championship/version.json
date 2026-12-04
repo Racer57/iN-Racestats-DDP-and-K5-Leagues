@@ -1,0 +1,10 @@
+{
+  "league_id": "K5",
+  "league_name": "K5 Championship",
+  "version": 1,
+  "last_updated": "2026-12-04",
+  "database_file": "league.db",
+  "sha256": "",
+  "file_size": 0,
+  "changelog": "Initial league release"
+}
