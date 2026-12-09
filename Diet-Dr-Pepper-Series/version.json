@@ -1,10 +1,10 @@
 {
     "league_id": "DDP",
     "league_name": "Diet Dr Pepper Series",
-    "version": 1,
-    "last_updated": "2026-12-04",
+    "version": 2,
+    "last_updated": "2026-12-09",
     "database_file": "DietDrPepperSeries-league.ddp",
-    "sha256": "9bc981cba9cbfb61bc9bba7e7b71c0d310dff53e8576f6286259c115e2bb0657",
-    "file_size": 5143906,
-    "changelog": ""
+    "sha256": "f3321f0e21e515941d03633059305085bc46bb51ed9960a3a8f116cd9755c63d",
+    "file_size": 4454192,
+    "changelog": "Season 8 - Race 1 New Smyrna Results"
 }
