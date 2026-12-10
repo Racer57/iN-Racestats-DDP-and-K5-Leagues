@@ -1,10 +1,10 @@
 {
-    "league_id": "K5",
+    "league_id": "K5CHAMPIONSH",
     "league_name": "K5 Championship",
-    "version": 1,
-    "last_updated": "2026-12-04",
+    "version": 2,
+    "last_updated": "2026-12-09",
     "database_file": "K5Championship-league.ddp",
-    "sha256": "2de954535ee4c9643b3a80cfe7fe4ad3715806da11706bdd22819d5808b78456",
-    "file_size": 15452809,
-    "changelog": ""
+    "sha256": "bb14fd66d647dd86f7a0188c93015b1e9bccc708ef9ba6ba8a61c6c65886cf09",
+    "file_size": 15500750,
+    "changelog": "Season 15 - Race 11 Iowa"
 }
