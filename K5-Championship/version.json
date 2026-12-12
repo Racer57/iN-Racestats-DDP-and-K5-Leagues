@@ -1,10 +1,10 @@
 {
     "league_id": "K5CHAMPIONSH",
     "league_name": "K5 Championship",
-    "version": 2,
-    "last_updated": "2026-12-09",
+    "version": 3,
+    "last_updated": "2026-12-11",
     "database_file": "K5Championship-league.ddp",
-    "sha256": "bb14fd66d647dd86f7a0188c93015b1e9bccc708ef9ba6ba8a61c6c65886cf09",
-    "file_size": 15500750,
-    "changelog": "Season 15 - Race 11 Iowa"
+    "sha256": "60ef77c029f2944522fd3b789775c1614fbf4f4fdf7657c5096b79696e434c7a",
+    "file_size": 16081812,
+    "changelog": "Special Events at Winchester"
 }
