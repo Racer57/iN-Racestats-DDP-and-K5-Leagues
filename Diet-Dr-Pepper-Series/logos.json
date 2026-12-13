@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-13",
+  "groups": {
+    "league": {
+      "file": "logos-league.zip",
+      "sha256": "24b24146d7a28875cce88170090531fadc4ddedc960913ee4679eef9c16b05ab",
+      "size": 817775,
+      "count": 5
+    },
+    "track": {
+      "file": "logos-track.zip",
+      "sha256": "c1684b52420ac4b03be4a1b4b77c119dc32286417e22aec9647f39967404928e",
+      "size": 4566055,
+      "count": 30
+    },
+    "make": {
+      "file": "logos-make.zip",
+      "sha256": "21bb51c9bf94717df86517abf0c32a7a4f21c92fa0b09d9f420c447750bfa614",
+      "size": 86352,
+      "count": 3
+    }
+  }
+}
