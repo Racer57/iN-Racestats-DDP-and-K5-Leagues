@@ -1,10 +1,10 @@
 {
     "league_id": "K5CHAMPIONSH",
     "league_name": "K5 Championship",
-    "version": 3,
-    "last_updated": "2026-12-11",
+    "version": 4,
+    "last_updated": "2026-12-16",
     "database_file": "K5Championship-league.ddp",
-    "sha256": "60ef77c029f2944522fd3b789775c1614fbf4f4fdf7657c5096b79696e434c7a",
-    "file_size": 16081812,
-    "changelog": "Special Events at Winchester"
+    "sha256": "b27b2f0b948c427ee0858ec01557cb31c18e9bf68c638886c453eec9e692e912",
+    "file_size": 16122490,
+    "changelog": "Race 12 of Sprint Series"
 }
